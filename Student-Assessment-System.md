@@ -1,3 +1,5 @@
+![UI Screenshot LOGO](https://www.sas.a3creators.co.in/images/sas_primages/Student.png)
+***
 
 Student Assessment System is a Mobile Application which is for the assessment of the students. <br>
 **Basically it contains the following features:**
